@@ -1,6 +1,6 @@
 # MeshVault for Windows
 
-[Download v0.1.1-beta](https://github.com/Zortheus/MeshVault-Releases/releases/tag/v0.1.1-beta) · Windows x64
+[Download v0.1.2-beta](https://github.com/Zortheus/MeshVault-Releases/releases/tag/v0.1.2-beta) · Windows x64
 
 Browse a folder of 3D models, filter thumbnails by filename or format, and inspect geometry and embedded animations.
 
@@ -20,6 +20,8 @@ Install or extract this version manually once if you have v0.1.0-beta. MeshVault
 Right-click the MV tray icon to check now or toggle startup checks. Select Update now to download, verify, and restart, or Later to keep working. Installed copies use the installer. Portable copies update in their current folder, which must be writable. Close other instances first.
 
 ## Viewing models
+
+FBX files with a skeleton but no mesh display an in-place skeleton preview. Use the animation controls to play or scrub the clip.
 
 Open a file or folder, or drag models into the window. To use Explorer, right-click a model and choose Open with. Browse to MeshVault.exe if necessary. Choose Always only for formats you want to associate.
 
