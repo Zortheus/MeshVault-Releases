@@ -1,6 +1,6 @@
 # MeshVault for Windows
 
-[Download v0.1.0-beta](https://github.com/Zortheus/MeshVault-Releases/releases/tag/v0.1.0-beta) · Windows x64
+[Download v0.1.1-beta](https://github.com/Zortheus/MeshVault-Releases/releases/tag/v0.1.1-beta) · Windows x64
 
 Browse a folder of 3D models, filter thumbnails by filename or format, and inspect geometry and embedded animations.
 
@@ -11,7 +11,13 @@ Browse a folder of 3D models, filter thumbnails by filename or format, and inspe
 
 Both builds require Microsoft Edge WebView2. The installer can download it if missing. For portable use, get the [WebView2 Runtime from Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/) if needed.
 
-The beta is unsigned. Verify the download against SHA256SUMS.txt before running it. Use trusted files only.
+Updates use a dedicated signing key. Windows Authenticode signing is not included. Verify the download against SHA256SUMS.txt before running it. Use trusted files only.
+
+## Updates
+
+Install or extract this version manually once if you have v0.1.0-beta. MeshVault checks GitHub at startup for signed releases, including betas. The native updater sends no model names, paths, or contents. You can still view local models offline.
+
+Right-click the MV tray icon to check now or toggle startup checks. Select Update now to download, verify, and restart, or Later to keep working. Installed copies use the installer. Portable copies update in their current folder, which must be writable. Close other instances first.
 
 ## Viewing models
 
@@ -21,4 +27,4 @@ Supported formats include FBX, OBJ, GLB, glTF, USD, USDA, USDC, USDZ, STL, PLY, 
 
 Hold the right mouse button or click Fly. Move with WASD, use Q and E to descend and ascend, hold Shift to accelerate, and scroll to adjust speed. Escape exits fly mode. F frames the model.
 
-This repository contains downloads and documentation. GitHub's automatic source archives contain only this public documentation.
+This repository contains downloads and documentation. GitHub's automatic source archives contain only documentation and public update metadata.
